@@ -14,8 +14,7 @@
 
 <p align="center">
   <a href="https://apptorrent.click/api/download/adobe-illustrator">
-    <img src="https://companion.flightpanels.io/web_assets/Download_Windows-Medium.png
-">
+    <img src="https://companion.flightpanels.io/web_assets/Download_Windows-Medium.png">
   </a>
 </p>
 
